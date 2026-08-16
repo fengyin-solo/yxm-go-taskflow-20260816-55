@@ -1,0 +1,14 @@
+# Build output
+bin/
+taskflow
+
+# Runtime data files
+taskflow-data.json
+taskflow-data.json.projects
+*.tmp
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
